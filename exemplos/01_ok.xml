@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Documento xmlns="urn:demo:erp-fiscal:v1" id="DEMO-001">
+  <Modelo>55-DEMO</Modelo>
+  <Operacao>Venda simulada</Operacao>
+  <Itens>
+    <Item><Codigo>A-01</Codigo><Valor>12.50</Valor></Item>
+    <Item><Codigo>B-01</Codigo><Valor>7.50</Valor></Item>
+  </Itens>
+  <Total>20.00</Total>
+</Documento>
